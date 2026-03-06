@@ -1,0 +1,90 @@
+{
+  "id": "huyen-giam-tien-toc",
+  "title": "Huyền Giám Tiên Tộc — Tu Tiên Là Tha Hóa",
+  "category": "tien_hiep",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "display_text": "Nếu tu tiên là để trường sinh...\nthì sao càng lên cao, càng giống quái vật?",
+      "spoken_text": "Nếu tu tiên là để trường sinh, thì vì sao càng lên cao, con người lại càng giống quái vật?",
+      "image_file": "scenes/scene-01.png",
+      "duration_seconds": 5.88
+    },
+    {
+      "scene_id": 2,
+      "display_text": "Huyền Giám Tiên Tộc\nTu hành = rời xa bản chất làm người",
+      "spoken_text": "Trong Huyền Giám Tiên Tộc, không đi theo con đường cường giả vi tôn quen thuộc, mà dựng lên một thế giới nơi mỗi lần đột phá cảnh giới là một lần con người tiến gần hơn đến sự tha hóa. Tu hành ở đây không phải hành trình trở thành tiên, mà là quá trình dần rời xa bản chất làm người.",
+      "image_file": "scenes/scene-02.png",
+      "duration_seconds": 15.504
+    },
+    {
+      "scene_id": 3,
+      "display_text": "Thai Tức Cảnh\nLinh khiếu — không phải ai cũng có",
+      "spoken_text": "Khởi đầu từ Thai Tức Cảnh, tu sĩ lần đầu chạm vào linh khí, nuôi dưỡng lục luân và nhen nhóm khát vọng thoát khỏi thân phận phàm nhân. Tuy nhiên, Thai Tức trong Huyền Giám Tiên Tộc đã đặt ra một vấn đề nền tảng: linh khiếu không phải thứ ai cũng có.",
+      "image_file": "scenes/scene-03.png",
+      "duration_seconds": 14.736
+    },
+    {
+      "scene_id": 4,
+      "display_text": "Mọi con đường vượt số phận\nđều bắt đầu bằng tội lỗi",
+      "spoken_text": "Việc nhà họ Lý sử dụng Huyền Châu Phù Loại để cưỡng ép người thường bước lên con đường tu hành, thực chất là hành vi đoạt thiên địa tạo hóa. Đó là sự can thiệp thô bạo vào trật tự tự nhiên. Ngay từ cảnh giới đầu tiên, truyện đã khẳng định một triết lý lạnh lùng: mọi con đường vượt khỏi số phận đều bắt đầu bằng tội lỗi.",
+      "image_file": "scenes/scene-04.png",
+      "duration_seconds": 18.696
+    },
+    {
+      "scene_id": 5,
+      "display_text": "Luyện Khí Cảnh\nTu tiên — cơ chế củng cố đặc quyền",
+      "spoken_text": "Bước sang Luyện Khí Cảnh, sự bất công không những không biến mất mà còn được hợp thức hóa. Dù cùng một cảnh giới, nhưng tu sĩ chính pháp và tu sĩ tạp khí bị phân chia rạch ròi như hai giai cấp khác nhau. Tu tiên, trong thế giới này, không phải con đường bình đẳng, mà là cơ chế củng cố đặc quyền, nơi xuất thân quyết định giá trị của một sinh mạng hơn cả nỗ lực cá nhân.",
+      "image_file": "scenes/scene-05.png",
+      "duration_seconds": 21.768
+    },
+    {
+      "scene_id": 6,
+      "display_text": "Trúc Cơ Cảnh\nThân bất do kỷ",
+      "spoken_text": "Trúc Cơ Cảnh là bước ngoặt quan trọng nhất, nơi tu sĩ đúc kết Tiên cơ và xác lập bản sắc đạo lộ của mình. Nhưng cũng chính tại đây, bi kịch hiện rõ nhất. Tiên cơ, thứ được xem là nền tảng của tương lai, lại đồng thời biến tu sĩ thành đạo sâm — món mồi béo bở trong mắt các Tử Phủ đại năng. Lý Thông Nhai sau khi Trúc Cơ đã ngộ ra chân lý đau đớn rằng thân bất do kỷ. Càng hiểu rõ bản thân là ai, tu sĩ càng dễ trở thành mục tiêu bị săn đuổi và nuốt chửng.",
+      "image_file": "scenes/scene-06.png",
+      "duration_seconds": 28.776
+    },
+    {
+      "scene_id": 7,
+      "display_text": "Tử Phủ Cảnh\nChúng sinh = tài nguyên",
+      "spoken_text": "Khi bước vào Tử Phủ Cảnh, tu sĩ không chỉ tăng mạnh về sức mạnh và thọ nguyên, mà còn bước qua ranh giới đạo đức của loài người. Ở cảnh giới này, chúng sinh không còn được nhìn nhận như sinh mệnh, mà chỉ là tài nguyên để nuôi dưỡng thần thông và Kim tính. Tiên nhân cũng nửa người nửa quỷ không còn là lời châm biếm, mà là mô tả chính xác cho sự biến dạng nhân tính khi quyền lực vượt quá giới hạn làm người.",
+      "image_file": "scenes/scene-07.png",
+      "duration_seconds": 22.584
+    },
+    {
+      "scene_id": 8,
+      "display_text": "Bất tử để làm gì\nnếu mất đi lý do tồn tại?",
+      "spoken_text": "Kim Đan, Nguyên Anh và Đạo Thai là những cảnh giới mang màu sắc huyền thoại, tượng trưng cho bất diệt và trường tồn. Nhưng Huyền Giám Tiên Tộc đặt ra một câu hỏi ngược lại: bất tử để làm gì, nếu phải đánh đổi cảm xúc, ký ức và lý do tồn tại? Có lẽ vì vậy mà Đạo Thai đã biến mất khỏi thế gian suốt hàng trăm năm, không phải vì khó đạt, mà vì cái giá của nó quá khủng khiếp.",
+      "image_file": "scenes/scene-08.png",
+      "duration_seconds": 22.392
+    },
+    {
+      "scene_id": 9,
+      "display_text": "Huyền Giám Tiên Tộc\nBản cáo trạng về nhân tính",
+      "spoken_text": "Huyền Giám Tiên Tộc không chỉ là một bộ truyện tu tiên gia tộc, mà là một bản cáo trạng lạnh lùng về nhân tính. Các cảnh giới càng cao, con người càng bị mài mòn, để rồi cuối cùng phải tự hỏi: nếu muốn giữ lại một chút an ổn cho gia tộc, liệu có bắt buộc phải nhuốm đầy máu và đánh mất chính mình hay không? Đạo hữu thấy hay thì theo dõi để cập nhật thêm nhiều review nữa nhé!",
+      "image_file": "scenes/scene-09.png",
+      "duration_seconds": 21.288
+    }
+  ],
+  "voice": {
+    "name": "vi-VN-NamMinhNeural",
+    "rate": "+0%",
+    "pitch": "+0Hz"
+  },
+  "bgm": {
+    "file": null,
+    "volume": 0.12
+  },
+  "subtitle": {
+    "font_size": 52,
+    "font_color": "white",
+    "outline_color": "black",
+    "position": "bottom"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  }
+}
